@@ -1,0 +1,16 @@
+.button {
+  border-radius: 6px;
+  background: rgb(200, 200, 222);
+  font-size: 1rem;
+  transition: border-color 0.25s;
+  border: none;
+  padding: 10px 25px;
+}
+
+.button:hover {
+  background: blue;
+}
+
+.accent {
+  background: var(--accent);
+}

@@ -1,0 +1,7 @@
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  gap: 40px;
+  padding: 10px;
+}
